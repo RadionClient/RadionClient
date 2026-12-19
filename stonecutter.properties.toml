@@ -1,0 +1,37 @@
+# Centralized properties for all Minecraft versions.
+# See https://stonecutter.kikugie.dev/wiki/config/properties#centralized-properties
+mod.id = "radion"
+mod.name = "Radion Client"
+mod.group = "dev.radion.client"
+mod.version = "1.0.0"
+
+# Fabric Loader for all versions (overridden for 1.8.9 below)
+deps.fabric_loader = "0.20.1"
+
+# NB: loomx.loom_version is intentionally NOT declared globally. The root project's
+# property export is untagged, so a global value would end up on the root buildscript
+# classpath and be inherited by every version (parent classloaders win), silently
+# overriding the per-version Loom variant. Declare it in each version section instead.
+
+["1.8.9"]
+# Legacy Fabric: obfuscated Minecraft, remapped by fabric-loom-remap,
+# Legacy Yarn mappings, Java 8, no Kotlin.
+mod.mc_compat = "1.8.9"
+deps.fabric_loader = "0.18.3"
+loomx.loom_version = "1.16-SNAPSHOT"
+deps.fabric_api = "1.13.2+1.8.9"
+deps.yarn_build = "604"
+
+["1.21.11"]
+# Modern Fabric: obfuscated Minecraft, Mojang mappings, Java 21, Kotlin.
+mod.mc_compat = "1.21.11"
+loomx.loom_version = "1.20.2"
+deps.fabric_api = "0.141.7+1.21.11"
+deps.fabric_language_kotlin = "1.14.4+kotlin.2.5.0"
+
+["26.3"]
+# Modern Fabric: unobfuscated Minecraft (no remapping), Java 25, Kotlin.
+mod.mc_compat = "~26.3"
+loomx.loom_version = "1.20.2"
+deps.fabric_api = "0.169.4+26.3"
+deps.fabric_language_kotlin = "1.14.4+kotlin.2.5.0"
