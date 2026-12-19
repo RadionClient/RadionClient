@@ -46,9 +46,6 @@
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-View%20License-2ea44a?style=for-the-badge" alt="License">
   </a>
-  <a href="https://github.com/reallytyler">
-    <img src="https://img.shields.io/badge/GitHub-Developer-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
 </p>
 
 ### License
