@@ -42,14 +42,14 @@
 
 ### Links
 
-\<p align="center">
-&#x20; \<a href="LICENSE">
-&#x20;   \<img src="[https://img.shields.io/badge/License-View%20License-2ea44f?style=for-the-badge](https://img.shields.io/badge/License-View%20License-2ea44f?style=for-the-badge)" alt="License">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/reallytyler](https://github.com/reallytyler)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Developer-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Developer-181717?style=for-the-badge\&logo=github)" alt="GitHub">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-View%20License-2ea44a?style=for-the-badge" alt="License">
+  </a>
+  <a href="https://github.com/reallytyler">
+    <img src="https://img.shields.io/badge/GitHub-Developer-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
 
 ### License
 
