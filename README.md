@@ -54,9 +54,3 @@
 ### License
 
 Licensed under the [GNU Affero General Public License v3.0](LICENSE).
-
----
-
-\<p align="center">
-&#x20; \<sub>Radion Client · Open Source\</sub>
-\</p>
